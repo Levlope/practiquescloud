@@ -26,3 +26,9 @@ Desplegament d'una arquitectura de xarxa i còmput a AWS mitjançant Infrastruct
 2. **Inicialitzar Terraform** dins de la carpeta `pt1-5`:
    ```bash
    terraform init
+
+### Bucket S3
+![Bucket S3](./assets/captura1.jpg)
+
+### Instàncies EC2
+![Instàncies EC2](./assets/captura2.jpg)
